@@ -1,0 +1,59 @@
+name: HoodaRun
+options:
+  bundleIdPrefix: ai.yashhooda
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  HoodaRun:
+    type: application
+    platform: iOS
+    sources: [HoodaRun]
+    info:
+      path: HoodaRun/Info.plist
+      properties:
+        CFBundleDisplayName: HoodaRun
+        ITSAppUsesNonExemptEncryption: false
+        LSApplicationCategoryType: public.app-category.healthcare-fitness
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSHealthShareUsageDescription: HoodaRun reads your runs, distance, heart rate and cardio fitness to show splits, match runs to your plan and estimate your lactate threshold.
+        NSHealthUpdateUsageDescription: HoodaRun schedules structured workouts to your Apple Watch.
+        NSCalendarsFullAccessUsageDescription: HoodaRun adds your planned runs to Apple Calendar and keeps them updated when you reschedule.
+    entitlements:
+      path: HoodaRun/HoodaRun.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.access: []
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ai.yashhooda.hoodarun
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""   # set your Team ID (or pick it in Signing & Capabilities)
+    dependencies:
+      - sdk: HealthKit.framework
+      - sdk: WorkoutKit.framework
+      - sdk: EventKit.framework
+
+  HoodaRunTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [HoodaRunTests]
+    dependencies:
+      - target: HoodaRun
+schemes:
+  HoodaRun:
+    build:
+      targets:
+        HoodaRun: all
+        HoodaRunTests: [test]
+    test:
+      targets: [HoodaRunTests]

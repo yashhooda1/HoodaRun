@@ -1,0 +1,560 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01BA2E7EE9524DCD7F8C2490 /* PaceZones.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F0054DAA6CA98D2699C48D6 /* PaceZones.swift */; };
+		07181126E2CEBE8D61DF5E8A /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 412B1169D8BC4E5EF74B8B88 /* Components.swift */; };
+		0B45A309FA25ECDF8045B886 /* PaceProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A87ACB75FF096025453C8E55 /* PaceProfile.swift */; };
+		2488BE0CAB0756227A490B73 /* SplitCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57A33E8E5EC82DA279D94DC9 /* SplitCalculatorTests.swift */; };
+		304DB5033EFDE307BEF6720D /* HealthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD603B30B3520F3750C9A3F6 /* HealthService.swift */; };
+		4B875BB4BF0C9CE8BB10A14C /* TemplateLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 451F6AF7422F5B18D6F7AC0A /* TemplateLibrary.swift */; };
+		5A6CDB1A1AE244CCC92CE5B6 /* DayDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7943B7BAC14297BFDF2B4890 /* DayDetailView.swift */; };
+		66AE5A991F9DE16D5F6920B0 /* SplitCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A38784DA7F322E2B3F940FB9 /* SplitCalculator.swift */; };
+		714E9D350890E14757363955 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70A5FD5DC4771D975FC535EF /* CalendarView.swift */; };
+		77F693ED5472E9063E036546 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C6347FE91187E48ECFDF8BC /* LibraryView.swift */; };
+		7D92FC0B9A24BE60260C86EB /* ThresholdEstimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 767B10FC285E9A85F4523682 /* ThresholdEstimator.swift */; };
+		80847AE3C2E9351C913ED15A /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4DA848C2DC827154BE82604 /* HistoryView.swift */; };
+		96EC3DA871CBF2B28BA51C75 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8B1FAC24CB694E7AA1B1FA5 /* Persistence.swift */; };
+		A6A65CB7FEDF00036C433445 /* WorkoutKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 63798BB2EF6BFDFBC5AB3F0C /* WorkoutKit.framework */; };
+		A74311DDF4E0634BC5236BBB /* HoodaRunApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98E57261B434AF2C895985FE /* HoodaRunApp.swift */; };
+		BB37E853410C53FABA6231C0 /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 155BAAA45F29E23DBEFEE900 /* HealthKit.framework */; };
+		CC0F3432285C7AFDB66A029F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2E19914A01D28366072A188 /* Assets.xcassets */; };
+		CE19DF0A3202073C7A97262B /* WorkoutEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D57FD6DD9C72B945F1C1AFC7 /* WorkoutEditorView.swift */; };
+		D9C0AEB062DB52A5BC302BD2 /* CalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BEE97CB93F5CE83B118CF95 /* CalendarService.swift */; };
+		EBE35827CEF825B6CCDC53F2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84DF2212BBB8137446031DEB /* SettingsView.swift */; };
+		EDE5306B2E5222E6B7E04A4D /* EventKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7B780BC9D4218EA54268976E /* EventKit.framework */; };
+		EE84B0F8B0D33F4E863CDA05 /* WorkoutSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB80A5A5F96666962444988D /* WorkoutSpec.swift */; };
+		EF5C976E48783B9894AAE75C /* ThresholdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2F2D33B6F7487854156A23 /* ThresholdView.swift */; };
+		F0C5D71FD1624ED7B0BB1982 /* ThresholdTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2F827DC0CC05DC2FB5DF3F4 /* ThresholdTests.swift */; };
+		F74FDEA080C8DE0ACE8FC3F4 /* Templates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 280A0D4D78C5AED94E74F24E /* Templates.swift */; };
+		FC024F7131E09D505E583DAF /* PlanCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FF7F90DBB7CE03818E7E583 /* PlanCoordinator.swift */; };
+		FD73F2BDA5274C340B4B3245 /* WorkoutKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296039E2CFAE278BD672DB03 /* WorkoutKitService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4ADC47BD72E37801AEC39D5F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B65A38D71F8DD0E5F774B37B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 25447C8172E3084222048175;
+			remoteInfo = HoodaRun;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		02CF7384117CFAB66EAFEEF2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		0F0054DAA6CA98D2699C48D6 /* PaceZones.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaceZones.swift; sourceTree = "<group>"; };
+		0FF7F90DBB7CE03818E7E583 /* PlanCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanCoordinator.swift; sourceTree = "<group>"; };
+		155BAAA45F29E23DBEFEE900 /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
+		1A2F2D33B6F7487854156A23 /* ThresholdView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThresholdView.swift; sourceTree = "<group>"; };
+		1C13864421091B8555064872 /* HoodaRun.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HoodaRun.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		280A0D4D78C5AED94E74F24E /* Templates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Templates.swift; sourceTree = "<group>"; };
+		296039E2CFAE278BD672DB03 /* WorkoutKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutKitService.swift; sourceTree = "<group>"; };
+		412B1169D8BC4E5EF74B8B88 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		451F6AF7422F5B18D6F7AC0A /* TemplateLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateLibrary.swift; sourceTree = "<group>"; };
+		57A33E8E5EC82DA279D94DC9 /* SplitCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitCalculatorTests.swift; sourceTree = "<group>"; };
+		5E8DE742C8A27F34C1FE6502 /* HoodaRun.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HoodaRun.entitlements; sourceTree = "<group>"; };
+		63798BB2EF6BFDFBC5AB3F0C /* WorkoutKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WorkoutKit.framework; path = System/Library/Frameworks/WorkoutKit.framework; sourceTree = SDKROOT; };
+		70A5FD5DC4771D975FC535EF /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		767B10FC285E9A85F4523682 /* ThresholdEstimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThresholdEstimator.swift; sourceTree = "<group>"; };
+		7943B7BAC14297BFDF2B4890 /* DayDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayDetailView.swift; sourceTree = "<group>"; };
+		7B780BC9D4218EA54268976E /* EventKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKit.framework; path = System/Library/Frameworks/EventKit.framework; sourceTree = SDKROOT; };
+		84DF2212BBB8137446031DEB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8BEE97CB93F5CE83B118CF95 /* CalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarService.swift; sourceTree = "<group>"; };
+		8C6347FE91187E48ECFDF8BC /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		98E57261B434AF2C895985FE /* HoodaRunApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoodaRunApp.swift; sourceTree = "<group>"; };
+		A2E19914A01D28366072A188 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A38784DA7F322E2B3F940FB9 /* SplitCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitCalculator.swift; sourceTree = "<group>"; };
+		A87ACB75FF096025453C8E55 /* PaceProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaceProfile.swift; sourceTree = "<group>"; };
+		AD603B30B3520F3750C9A3F6 /* HealthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthService.swift; sourceTree = "<group>"; };
+		AFB283C789F6F25640A199F8 /* HoodaRunTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HoodaRunTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B8B1FAC24CB694E7AA1B1FA5 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		D2F827DC0CC05DC2FB5DF3F4 /* ThresholdTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThresholdTests.swift; sourceTree = "<group>"; };
+		D4DA848C2DC827154BE82604 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		D57FD6DD9C72B945F1C1AFC7 /* WorkoutEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutEditorView.swift; sourceTree = "<group>"; };
+		FB80A5A5F96666962444988D /* WorkoutSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutSpec.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CCCA0190E34C7D087F688508 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB37E853410C53FABA6231C0 /* HealthKit.framework in Frameworks */,
+				A6A65CB7FEDF00036C433445 /* WorkoutKit.framework in Frameworks */,
+				EDE5306B2E5222E6B7E04A4D /* EventKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0350DDDFD74ACB68C4415BB6 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				8BEE97CB93F5CE83B118CF95 /* CalendarService.swift */,
+				AD603B30B3520F3750C9A3F6 /* HealthService.swift */,
+				0FF7F90DBB7CE03818E7E583 /* PlanCoordinator.swift */,
+				A38784DA7F322E2B3F940FB9 /* SplitCalculator.swift */,
+				767B10FC285E9A85F4523682 /* ThresholdEstimator.swift */,
+				296039E2CFAE278BD672DB03 /* WorkoutKitService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2AEBBC9FF4A10AE2F7559BAA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1C13864421091B8555064872 /* HoodaRun.app */,
+				AFB283C789F6F25640A199F8 /* HoodaRunTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		375A4847B90E0BDD6EA59E9A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				98E57261B434AF2C895985FE /* HoodaRunApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4BFF4E5D8D2912A3DDAFBEBC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				70A5FD5DC4771D975FC535EF /* CalendarView.swift */,
+				412B1169D8BC4E5EF74B8B88 /* Components.swift */,
+				7943B7BAC14297BFDF2B4890 /* DayDetailView.swift */,
+				D4DA848C2DC827154BE82604 /* HistoryView.swift */,
+				8C6347FE91187E48ECFDF8BC /* LibraryView.swift */,
+				84DF2212BBB8137446031DEB /* SettingsView.swift */,
+				1A2F2D33B6F7487854156A23 /* ThresholdView.swift */,
+				D57FD6DD9C72B945F1C1AFC7 /* WorkoutEditorView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B2ED8D3B4A5E370A9F4EF2F3 /* HoodaRunTests */ = {
+			isa = PBXGroup;
+			children = (
+				57A33E8E5EC82DA279D94DC9 /* SplitCalculatorTests.swift */,
+				D2F827DC0CC05DC2FB5DF3F4 /* ThresholdTests.swift */,
+			);
+			path = HoodaRunTests;
+			sourceTree = "<group>";
+		};
+		D00C68815E5F4B16D551FE13 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7B780BC9D4218EA54268976E /* EventKit.framework */,
+				155BAAA45F29E23DBEFEE900 /* HealthKit.framework */,
+				63798BB2EF6BFDFBC5AB3F0C /* WorkoutKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E2BE44DCD11661258191D28C = {
+			isa = PBXGroup;
+			children = (
+				EC6F50607784903511D5A8FA /* HoodaRun */,
+				B2ED8D3B4A5E370A9F4EF2F3 /* HoodaRunTests */,
+				D00C68815E5F4B16D551FE13 /* Frameworks */,
+				2AEBBC9FF4A10AE2F7559BAA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E4CEA3DBDE1AEBEC467B76EC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A87ACB75FF096025453C8E55 /* PaceProfile.swift */,
+				0F0054DAA6CA98D2699C48D6 /* PaceZones.swift */,
+				B8B1FAC24CB694E7AA1B1FA5 /* Persistence.swift */,
+				451F6AF7422F5B18D6F7AC0A /* TemplateLibrary.swift */,
+				280A0D4D78C5AED94E74F24E /* Templates.swift */,
+				FB80A5A5F96666962444988D /* WorkoutSpec.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EC6F50607784903511D5A8FA /* HoodaRun */ = {
+			isa = PBXGroup;
+			children = (
+				A2E19914A01D28366072A188 /* Assets.xcassets */,
+				5E8DE742C8A27F34C1FE6502 /* HoodaRun.entitlements */,
+				02CF7384117CFAB66EAFEEF2 /* Info.plist */,
+				375A4847B90E0BDD6EA59E9A /* App */,
+				E4CEA3DBDE1AEBEC467B76EC /* Models */,
+				0350DDDFD74ACB68C4415BB6 /* Services */,
+				4BFF4E5D8D2912A3DDAFBEBC /* Views */,
+			);
+			path = HoodaRun;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		25447C8172E3084222048175 /* HoodaRun */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38F2CEECDE1F62B0CDC0C9AE /* Build configuration list for PBXNativeTarget "HoodaRun" */;
+			buildPhases = (
+				B393ECD6A0155313828A75FA /* Sources */,
+				B8603C63F2B2CDC822FE8790 /* Resources */,
+				CCCA0190E34C7D087F688508 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HoodaRun;
+			packageProductDependencies = (
+			);
+			productName = HoodaRun;
+			productReference = 1C13864421091B8555064872 /* HoodaRun.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DF29105FDBD458227D74EEEA /* HoodaRunTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1FBC109CFEB6F3EA737ABCF /* Build configuration list for PBXNativeTarget "HoodaRunTests" */;
+			buildPhases = (
+				2DADA97876DD00B5C710B6C9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1BB96C1A58E0BFD98351F3EA /* PBXTargetDependency */,
+			);
+			name = HoodaRunTests;
+			packageProductDependencies = (
+			);
+			productName = HoodaRunTests;
+			productReference = AFB283C789F6F25640A199F8 /* HoodaRunTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B65A38D71F8DD0E5F774B37B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					25447C8172E3084222048175 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = BAE759E8702A9DC28D416036 /* Build configuration list for PBXProject "HoodaRun" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E2BE44DCD11661258191D28C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2AEBBC9FF4A10AE2F7559BAA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				25447C8172E3084222048175 /* HoodaRun */,
+				DF29105FDBD458227D74EEEA /* HoodaRunTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B8603C63F2B2CDC822FE8790 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC0F3432285C7AFDB66A029F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2DADA97876DD00B5C710B6C9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2488BE0CAB0756227A490B73 /* SplitCalculatorTests.swift in Sources */,
+				F0C5D71FD1624ED7B0BB1982 /* ThresholdTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B393ECD6A0155313828A75FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9C0AEB062DB52A5BC302BD2 /* CalendarService.swift in Sources */,
+				714E9D350890E14757363955 /* CalendarView.swift in Sources */,
+				07181126E2CEBE8D61DF5E8A /* Components.swift in Sources */,
+				5A6CDB1A1AE244CCC92CE5B6 /* DayDetailView.swift in Sources */,
+				304DB5033EFDE307BEF6720D /* HealthService.swift in Sources */,
+				80847AE3C2E9351C913ED15A /* HistoryView.swift in Sources */,
+				A74311DDF4E0634BC5236BBB /* HoodaRunApp.swift in Sources */,
+				77F693ED5472E9063E036546 /* LibraryView.swift in Sources */,
+				0B45A309FA25ECDF8045B886 /* PaceProfile.swift in Sources */,
+				01BA2E7EE9524DCD7F8C2490 /* PaceZones.swift in Sources */,
+				96EC3DA871CBF2B28BA51C75 /* Persistence.swift in Sources */,
+				FC024F7131E09D505E583DAF /* PlanCoordinator.swift in Sources */,
+				EBE35827CEF825B6CCDC53F2 /* SettingsView.swift in Sources */,
+				66AE5A991F9DE16D5F6920B0 /* SplitCalculator.swift in Sources */,
+				4B875BB4BF0C9CE8BB10A14C /* TemplateLibrary.swift in Sources */,
+				F74FDEA080C8DE0ACE8FC3F4 /* Templates.swift in Sources */,
+				7D92FC0B9A24BE60260C86EB /* ThresholdEstimator.swift in Sources */,
+				EF5C976E48783B9894AAE75C /* ThresholdView.swift in Sources */,
+				CE19DF0A3202073C7A97262B /* WorkoutEditorView.swift in Sources */,
+				FD73F2BDA5274C340B4B3245 /* WorkoutKitService.swift in Sources */,
+				EE84B0F8B0D33F4E863CDA05 /* WorkoutSpec.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1BB96C1A58E0BFD98351F3EA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 25447C8172E3084222048175 /* HoodaRun */;
+			targetProxy = 4ADC47BD72E37801AEC39D5F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		456AA4125FFDCF6D28A94535 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HoodaRun/HoodaRun.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 8MS3Z499HU;
+				INFOPLIST_FILE = HoodaRun/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.yashhooda.hoodarun;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		721465C76FBE7727843C274B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		848DD134DD0BFE18DF93D673 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.yashhooda.HoodaRunTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HoodaRun.app/HoodaRun";
+			};
+			name = Release;
+		};
+		A90A5DCF2D5B1E907F99F20C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E9F8EB3077CF16FC3CFAD0DE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.yashhooda.HoodaRunTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HoodaRun.app/HoodaRun";
+			};
+			name = Debug;
+		};
+		ED72867E1DEE3F9091F9AB34 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HoodaRun/HoodaRun.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 8MS3Z499HU;
+				INFOPLIST_FILE = HoodaRun/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.yashhooda.hoodarun;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		38F2CEECDE1F62B0CDC0C9AE /* Build configuration list for PBXNativeTarget "HoodaRun" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				456AA4125FFDCF6D28A94535 /* Debug */,
+				ED72867E1DEE3F9091F9AB34 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BAE759E8702A9DC28D416036 /* Build configuration list for PBXProject "HoodaRun" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				721465C76FBE7727843C274B /* Debug */,
+				A90A5DCF2D5B1E907F99F20C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D1FBC109CFEB6F3EA737ABCF /* Build configuration list for PBXNativeTarget "HoodaRunTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9F8EB3077CF16FC3CFAD0DE /* Debug */,
+				848DD134DD0BFE18DF93D673 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B65A38D71F8DD0E5F774B37B /* Project object */;
+}
