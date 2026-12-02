@@ -8,7 +8,7 @@ settings:
   base:
     SWIFT_VERSION: "5.0"
     MARKETING_VERSION: "0.1.0"
-    CURRENT_PROJECT_VERSION: "1"
+    CURRENT_PROJECT_VERSION: "2"
 targets:
   HoodaRun:
     type: application
@@ -30,9 +30,8 @@ targets:
       properties:
         com.apple.developer.healthkit: true
         com.apple.developer.healthkit.access: []
-        # Paid Apple Developer team only — uncomment with CloudKitPlanStore.available = true:
-        # com.apple.developer.icloud-container-identifiers: [iCloud.ai.yashhooda.HoodaRun]
-        # com.apple.developer.icloud-services: [CloudKit]
+        com.apple.developer.icloud-container-identifiers: [iCloud.ai.yashhooda.HoodaRun]
+        com.apple.developer.icloud-services: [CloudKit]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: ai.yashhooda.hoodarun

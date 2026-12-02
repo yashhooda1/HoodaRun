@@ -33,11 +33,10 @@ enum CloudKitPlanStore {
         CKContainer(identifier: containerID).privateCloudDatabase
     }
 
-    /// The iCloud capability needs a paid Apple Developer team. While the app
-    /// is signed with a free Personal Team this stays false, so nothing here
-    /// ever touches CKContainer (which would crash without the entitlement).
-    /// Set to true once the iCloud entitlement is back in HoodaRun.entitlements.
-    static let available = false
+    /// Requires the iCloud › CloudKit entitlement (paid Apple Developer team).
+    /// If the entitlement is ever removed, set this back to false — touching
+    /// CKContainer without it crashes.
+    static let available = true
 
     /// On by default; a toggle in settings can turn it off.
     static var isEnabled: Bool {
