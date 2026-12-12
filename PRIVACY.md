@@ -1,6 +1,6 @@
 # HoodaRun Privacy Policy
 
-_Last updated: December 3, 2026_
+_Last updated: December 11, 2026_
 
 HoodaRun helps you plan structured runs, send them to your Apple Watch, and review your splits and lactate threshold. It's built so that your data stays on your device unless you turn on one of the optional features below.
 
@@ -34,18 +34,10 @@ If you use mcp.yashhooda.ai, you create an account there with an email and passw
 
 Each account's data is kept separate and is never shared with other accounts, sold, or used for advertising. To delete your account and everything stored with it, sign in at **mcp.yashhooda.ai/account** and choose **Delete account**. If you signed in with Apple, this also removes HoodaRun from your Apple ID. Connecting Claude or ChatGPT is your choice, and what you send to them is governed by their own privacy policies.
 
-## Strava (optional)
-
-Strava is off until you connect your account in Settings. Once you do, HoodaRun uploads each run you record on your Apple Watch straight from your iPhone to your Strava account. Each upload includes the GPS route, distance, time, heart rate, laps, and the name of the workout you planned. After that, Strava's own privacy policy governs the activity.
-
-- The sign-in tokens Strava issues are stored in your iPhone's Keychain.
-- To finish sign-in, HoodaRun sends the one-time Strava authorization code, and later a refresh token, to a small service at yashhooda.ai. That service adds HoodaRun's app credentials and passes the request on to Strava. It never receives your workout or health data, and it does not store tokens.
-- You can turn off auto-upload or disconnect at any time in **Settings → Strava**. You can also revoke access on strava.com under **Settings → My Apps**.
-
 ## What HoodaRun does not do
 
 - HoodaRun has no analytics, advertising or tracking. The app itself has no account; an account exists only if you choose to use mcp.yashhooda.ai.
-- Your health data leaves your iPhone only when you turn on Strava (to your Strava account) or **Share completed workouts** (as the summaries described above, to the plan server you chose). It is never sold or used for advertising or marketing.
+- Your health data leaves your iPhone only when you turn on **Share completed workouts** (as the summaries described above, to the plan server you chose). It is never sold or used for advertising or marketing.
 - HoodaRun does not store health data in iCloud.
 
 Apart from the optional features above, your workouts, plans and threshold history are stored only in the app on your iPhone. Deleting the app deletes them. You can turn off any permission at any time in **Settings → Health → Data Access & Devices → HoodaRun**, or in **Settings → Privacy & Security → Calendars**.
