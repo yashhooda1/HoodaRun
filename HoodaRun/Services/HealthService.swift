@@ -29,7 +29,6 @@ final class HealthService {
 
     private var readTypes: Set<HKObjectType> {
         [HKObjectType.workoutType(),
-         HKSeriesType.workoutRoute(),
          HKQuantityType(.distanceWalkingRunning),
          HKQuantityType(.heartRate),
          HKQuantityType(.runningSpeed),
