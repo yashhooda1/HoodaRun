@@ -55,6 +55,13 @@ enum CloudKitPlanStore {
     /// GREATER_THAN_OR_EQUALS"), so fetch all (needs `recordName` Queryable) and
     /// drop past days below. Text order is date order for this format.
     static func upcoming(from day: String) async throws -> [(item: MCPFeedWorkout, record: CKRecord)] {
+        try await fetchUpcoming(from: day).pairs
+    }
+
+    /// As `upcoming`, plus the names of upcoming records that couldn't be read,
+    /// so the sync can say so instead of dropping them without a word.
+    static func fetchUpcoming(from day: String) async throws
+        -> (pairs: [(item: MCPFeedWorkout, record: CKRecord)], skipped: [String]) {
         let query = CKQuery(recordType: recordType,
                             predicate: NSPredicate(value: true))
         query.sortDescriptors = [NSSortDescriptor(key: "date", ascending: true)]
@@ -70,13 +77,17 @@ enum CloudKitPlanStore {
         }
 
         let decoder = JSONDecoder()
-        return records.compactMap { rec in
-            guard let date = rec["date"] as? String, date >= day,
-                  let rev = rec["rev"] as? String,
+        var skipped: [String] = []
+        let pairs: [(item: MCPFeedWorkout, record: CKRecord)] = records.compactMap { rec in
+            guard let date = rec["date"] as? String, date >= day else { return nil }
+            guard let rev = rec["rev"] as? String,
                   let name = rec["name"] as? String,
                   let json = (rec["workoutJSON"] as? String)?.data(using: .utf8),
                   let workout = try? decoder.decode(MCPCustomWorkout.self, from: json)
-            else { return nil }   // malformed records are skipped, never scheduled
+            else {   // malformed records are skipped, never scheduled, but reported
+                skipped.append("\(rec["name"] as? String ?? "A workout") on \(date)")
+                return nil
+            }
             let time = (rec["time"] as? String).flatMap { $0.isEmpty ? nil : $0 }
             let item = MCPFeedWorkout(id: rec.recordID.recordName.uppercased(), rev: rev,
                                       date: date, time: time, name: name,
@@ -84,6 +95,7 @@ enum CloudKitPlanStore {
                                       plan: nil, description: nil, workout: workout)
             return (item, rec)
         }
+        return (pairs, skipped)
     }
 
     /// Write `scheduledRev` back only where it changed. Best-effort.
