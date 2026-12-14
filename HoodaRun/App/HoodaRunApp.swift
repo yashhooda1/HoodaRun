@@ -34,13 +34,13 @@ struct RootView: View {
                 .tabItem { Label("Settings", systemImage: "gearshape") }
         }
         .task { await coordinator.bootstrap(context) }
-        .task { _ = try? await MCPPlanSync.shared.sync() }
+        .task { await MCPPlanSync.shared.syncAndRecord() }
         .onChange(of: scenePhase) { _, phase in
             // Pick up runs finished on the watch while the app was in the background.
             if phase == .active {
                 Task { await coordinator.refresh(context) }
                 // Pull plans from the MCP feed / yashhooda.ai builder. Quiet when nothing is set up.
-                Task { _ = try? await MCPPlanSync.shared.sync() }
+                Task { await MCPPlanSync.shared.syncAndRecord() }
             }
         }
     }
